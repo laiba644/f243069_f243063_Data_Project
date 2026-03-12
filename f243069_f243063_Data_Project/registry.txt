@@ -1,0 +1,51 @@
+5
+FX-555
+Boeing 727 Cargo
+90
+lhr
+jfk
+in flight
+4
+16
+4
+0
+PK-786
+Boeing 737
+75
+JFK
+LHR
+in flight
+3
+6
+14
+0
+AF-505
+Airbus A330
+60
+SIN
+JFK
+in flight
+3
+14
+8
+0
+EK-202
+Boeing 777
+85
+DXB
+JFK
+low fuel emergency
+2
+9
+11
+0
+LH-404
+Airbus A320
+95
+LHR
+SIN
+in flight
+4
+17
+6
+0
